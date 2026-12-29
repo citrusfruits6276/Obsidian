@@ -5,3 +5,10 @@
 
 # 바우처 번호가 들어 있는 노트
 CCNA.md
+
+# 하위 폴더 보관함의 창 상태 파일
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+
+# 사용하지 않는 보관함
+/Obsidian_en/
